@@ -1,0 +1,48 @@
+
+services:
+  db:
+    image: postgis/postgis:17-3.6
+    container_name: eventmap-db
+    environment:
+      POSTGRES_DB: moscow_events
+      POSTGRES_USER: postgres
+      POSTGRES_PASSWORD: eventmap_local_password
+    volumes:
+      - postgres_data:/var/lib/postgresql/data
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U postgres -d moscow_events"]
+      interval: 5s
+      timeout: 5s
+      retries: 10
+    restart: unless-stopped
+
+  backend:
+    image: ghcr.io/nelkor/moscow-events:latest
+    container_name: eventmap-backend
+    environment:
+      PG_HOST: db
+      PG_PORT: 5432
+      PG_DB_NAME: moscow_events
+      PG_USER_NAME: postgres
+      PG_USER_PASSWORD: eventmap_local_password
+      SEED_MODE: sample
+    ports:
+      - "8000:8000"
+    depends_on:
+      db:
+        condition: service_healthy
+    restart: unless-stopped
+
+  frontend:
+    build:
+      context: ./frontend
+      dockerfile: Dockerfile
+    container_name: eventmap-frontend
+    ports:
+      - "8080:80"
+    depends_on:
+      - backend
+    restart: unless-stopped
+
+volumes:
+  postgres_data:

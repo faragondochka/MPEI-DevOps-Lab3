@@ -1,0 +1,40 @@
+﻿{
+    "id":  "107bfd2d-3e31-5674-ad51-b55ad46f29e8",
+    "created_at":  "2026-12-31T21:00:00Z",
+    "updated_at":  "2026-12-31T21:00:00Z",
+    "title":  "ÐÐ¾ÑÐ¾Ð´ÑÐºÐ¾Ðµ ÑÐ¾Ð±ÑÑÐ¸Ðµ 01",
+    "description":  null,
+    "artist_id":  "6520e034-e1e1-546a-91a9-fc40363847eb",
+    "venue_id":  "c746e722-5b52-5720-9c74-5d109485c546",
+    "series_id":  "82d5d214-0861-50ed-9150-fe0463937a6e",
+    "genre_code":  "concert",
+    "starts_at":  "2027-02-17T16:00:00Z",
+    "ends_at":  "2027-02-17T18:00:00Z",
+    "price_rub":  400,
+    "age_rating":  0,
+    "ticket_quota":  10,
+    "status":  "published",
+    "tags":  [
+                 "sample",
+                 "family"
+             ],
+    "sold_tickets":  10,
+    "available_tickets":  0,
+    "occupancy_percent":  100.0,
+    "venue":  {
+                  "id":  "c746e722-5b52-5720-9c74-5d109485c546",
+                  "created_at":  "2026-12-31T21:00:00Z",
+                  "updated_at":  "2026-12-31T21:00:00Z",
+                  "name":  "Ð¢ÐµÐ°ÑÑÐ°Ð»ÑÐ½ÑÐ¹ Ð·Ð°Ð»",
+                  "city":  "ÐÐ¾ÑÐºÐ²Ð°",
+                  "district_code":  "CAO",
+                  "street":  "Ð¢ÐµÐ°ÑÑÐ°Ð»ÑÐ½Ð°Ñ Ð¿Ð»Ð¾ÑÐ°Ð´Ñ",
+                  "house":  "1",
+                  "formatted_address":  "ÐÐ¾ÑÐºÐ²Ð°, Ð¢ÐµÐ°ÑÑÐ°Ð»ÑÐ½Ð°Ñ Ð¿Ð»Ð¾ÑÐ°Ð´Ñ, 1",
+                  "latitude":  55.760236,
+                  "longitude":  37.618498,
+                  "capacity":  500,
+                  "description":  null
+              },
+    "distance_m":  0.0
+}
